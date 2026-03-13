@@ -1,6 +1,7 @@
 # netsuite-mcp
 
-Local MCP proxy for NetSuite. Authenticates via OAuth 2.0 Authorization Code + PKCE (browser login), then bridges your MCP client (VS Code, etc.) to NetSuite's MCP endpoint over stdio.
+A local bridge for MCP tools that handles OAuth and relays messages between your MCP client and NetSuite.
+
 
 Tokens are cached in the OS keychain via [Bun secrets](https://bun.sh/docs/runtime/secrets) — subsequent runs skip the browser until the refresh token expires.
 
