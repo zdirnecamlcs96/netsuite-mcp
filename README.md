@@ -60,7 +60,7 @@ Tokens are cached in the OS keychain via [Bun secrets](https://bun.sh/docs/runti
 ```bash
 NETSUITE_ACCOUNT=1234567 \
 NETSUITE_CLIENT_ID=your-client-id \
-bunx git+ssh://git@github.com:zdirnecamlcs96/netsuite-mcp.git
+bunx github:zdirnecamlcs96/netsuite-mcp
 ```
 
 On first run, a browser window opens for NetSuite login. After login, select a role with **NetSuite AI Connector** permissions and click **Allow** on the consent screen. The login prompt times out after **5 minutes** — re-run the command to try again.
@@ -96,7 +96,7 @@ On first run, a browser window opens for NetSuite login. After login, select a r
     "netsuite": {
       "type": "stdio",
       "command": "bunx",
-      "args": ["git+ssh://git@github.com:zdirnecamlcs96/netsuite-mcp.git"],
+      "args": ["github:zdirnecamlcs96/netsuite-mcp"],
       "env": {
         "NETSUITE_ACCOUNT": "${input:netsuiteAccount}",
         "NETSUITE_CLIENT_ID": "${input:netsuiteClientId}",
