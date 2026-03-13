@@ -1,7 +1,7 @@
 {
   "name": "netsuite-mcp",
   "version": "1.0.0",
-  "description": "MCP proxy for NetSuite with OAuth2 JWT client assertion",
+  "description": "MCP proxy for NetSuite with OAuth 2.0 Authorization Code + PKCE",
   "type": "module",
   "packageManager": "bun@1.3.10",
   "bin": {
